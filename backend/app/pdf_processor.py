@@ -14,7 +14,7 @@ from typing import Dict, List, Optional
 
 # Third-party library imports
 import fitz  # PyMuPDF
-from langchain.text_splitter import RecursiveCharacterTextSplitter
+from langchain_text_splitters import RecursiveCharacterTextSplitter
 from sentence_transformers import SentenceTransformer
 
 # Local application/library imports

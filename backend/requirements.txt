@@ -4,7 +4,9 @@ sqlalchemy
 pydantic
 PyMuPDF
 langchain
+langchain-text-splitters
 sentence-transformers
 chromadb
 python-multipart
 aiofiles
+fastapi-mcp
