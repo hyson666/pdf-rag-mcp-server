@@ -317,4 +317,8 @@ pyrightconfig.json
 *.sqlite
 *.sqlite3
 
+# Uploaded pdf-s
+**/uploads/
+
 # End of https://www.toptal.com/developers/gitignore/api/python,node
+
